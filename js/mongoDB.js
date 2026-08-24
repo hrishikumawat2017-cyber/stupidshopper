@@ -1,32 +1,57 @@
-import { MongoClient, ServerApiVersion } from 'mongodb';
+/**
+ * js/mongoDB.js
+ * ─────────────────────────────────────────────────────────
+ * Veshaa – Reusable MongoDB Connection Module
+ *
+ * Provides a singleton MongoClient for use in Node.js scripts.
+ * Reads the connection URI from .env via dotenv.
+ *
+ * Usage in any Node script:
+ *   const { getClient, getDb } = require('./mongoDB');
+ *   const db  = await getDb();                   // "veshaa" db
+ *   const col = db.collection('inventory');
+ * ─────────────────────────────────────────────────────────
+ */
 
-// Replace the placeholder with your Atlas connection string
-const uri = '<connection-string>';
+'use strict';
 
-// Create a MongoClient with a MongoClientOptions object to set the Stable API version
-const client = new MongoClient(uri, {
-    serverApi: {
-        version: ServerApiVersion.v1,
-        strict: true,
-        deprecationErrors: true,
-    },
-});
+require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
 
-export async function runStableAPIConnect() {
-    try {
-        // Connect the client to the server (optional starting in v4.7)
-        await client.connect();
+const { MongoClient, ServerApiVersion } = require('mongodb');
 
-        // Send a ping to confirm a successful connection
-        const result = await client.db('admin').command({ ping: 1 });
-        console.log(
-            'Pinged your deployment. You successfully connected to MongoDB!'
-        );
-        return result;
-    } finally {
-        // Ensures that the client will close when you finish/error
-        await client.close();
-    }
+const MONGODB_URI = process.env.MONGODB_URI;
+const DB_NAME     = process.env.MONGODB_DB || 'veshaa';
+
+if (!MONGODB_URI) {
+  throw new Error('MONGODB_URI is not set. Check your .env file.');
 }
-runStableAPIConnect().catch(console.dir);
 
+/* ─── Singleton client ───────────────────────────────────── */
+let _client = null;
+
+async function getClient() {
+  if (_client) return _client;
+  _client = new MongoClient(MONGODB_URI, {
+    serverApi: {
+      version: ServerApiVersion.v1,
+      strict: true,
+      deprecationErrors: true,
+    },
+  });
+  await _client.connect();
+  return _client;
+}
+
+async function getDb(dbName = DB_NAME) {
+  const client = await getClient();
+  return client.db(dbName);
+}
+
+async function closeClient() {
+  if (_client) {
+    await _client.close();
+    _client = null;
+  }
+}
+
+module.exports = { getClient, getDb, closeClient, DB_NAME };

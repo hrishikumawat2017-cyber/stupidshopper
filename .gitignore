@@ -1,0 +1,12 @@
+# Veshaa – .gitignore
+# Protect secrets and skip unnecessary files
+
+# Environment secrets
+.env
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
