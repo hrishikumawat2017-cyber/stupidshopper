@@ -235,7 +235,7 @@ export function initSignupForm() {
     // Success
     form.reset();
     showToast(
-      'Welcome to Veshaa!',
+      'Welcome to Paridhan!',
       `You've been added to our exclusive list, ${nameInput.value.split(' ')[0] || 'dear friend'}.`
     );
   });
