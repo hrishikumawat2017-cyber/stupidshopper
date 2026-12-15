@@ -1264,3 +1264,229 @@ button, input, select, textarea {
     grid-template-columns: 1fr;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════════════
+   LUSION-STYLE WEBGL FLUID, RETICLE CURSOR, 3D TILT & CURTAINS
+   ═══════════════════════════════════════════════════════════════════ */
+
+.lusion-webgl-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+header, main, footer {
+  position: relative;
+  z-index: 2;
+}
+
+/* Scroll Progress Rail */
+.lusion-scroll-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 250;
+  transform-origin: left center;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, var(--cs-amber), var(--cs-cyan), var(--cs-red));
+  box-shadow: 0 0 12px rgba(245, 166, 35, 0.7);
+  pointer-events: none;
+}
+
+/* Custom Tactical Reticle Cursor */
+.lusion-cursor-enabled,
+.lusion-cursor-enabled * {
+  cursor: none !important;
+}
+
+.lusion-cursor {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.lusion-cursor.visible {
+  opacity: 1;
+}
+
+.lusion-cursor-ring {
+  position: fixed;
+  top: -20px;
+  left: -20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(245, 166, 35, 0.75);
+  box-shadow: 0 0 18px rgba(245, 166, 35, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.22s ease, height 0.22s ease, top 0.22s ease, left 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+  will-change: transform;
+}
+
+.lusion-cursor-dot {
+  position: fixed;
+  top: -3px;
+  left: -3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cs-cyan);
+  box-shadow: 0 0 10px var(--cs-cyan);
+  will-change: transform;
+}
+
+.lusion-cursor.hovering .lusion-cursor-ring {
+  top: -32px;
+  left: -32px;
+  width: 64px;
+  height: 64px;
+  border-color: var(--cs-cyan);
+  background: rgba(56, 189, 248, 0.09);
+}
+
+.lusion-cursor.clicking .lusion-cursor-ring {
+  transform-origin: center;
+  border-color: var(--cs-red);
+  box-shadow: 0 0 26px rgba(239, 68, 68, 0.65);
+}
+
+.lusion-cursor-label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cs-cyan);
+}
+
+/* 3D Perspective Tilt + Specular Glare */
+.portal-card,
+.skin-card,
+.store-card,
+.hud-card,
+.stat-tile {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.lusion-tilted {
+  position: relative;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.lusion-tilted::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(
+    260px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(255, 255, 255, 0.13),
+    rgba(245, 166, 35, 0.07) 35%,
+    transparent 70%
+  );
+  z-index: 4;
+}
+
+/* Kinetic Scroll Reveal */
+.lusion-reveal {
+  opacity: 0;
+  transform: translateY(26px) scale(0.985);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lusion-reveal.lusion-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Preloader & Page Transition Curtain */
+.lusion-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+  background: radial-gradient(circle at 50% 45%, #121827, #05070b 75%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(0);
+  transition: transform 0.52s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.24s ease;
+}
+
+.lusion-curtain.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.lusion-curtain.wipe-in {
+  opacity: 1;
+}
+
+.lusion-curtain.reveal-out {
+  transform: translateY(-100%);
+}
+
+.lusion-curtain-inner {
+  text-align: center;
+  width: min(320px, 85vw);
+}
+
+.lusion-curtain-tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--cs-cyan);
+  margin-bottom: 0.45rem;
+}
+
+.lusion-curtain-num {
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--cs-amber-bright);
+  line-height: 1;
+  margin-bottom: 0.8rem;
+}
+
+.lusion-curtain-line {
+  height: 3px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lusion-curtain-line span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--cs-amber), var(--cs-cyan));
+  transition: width 0.12s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lusion-webgl-canvas,
+  .lusion-cursor,
+  .lusion-curtain,
+  .lusion-scroll-bar {
+    display: none !important;
+  }
+  .lusion-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -19,6 +19,7 @@ import {
   escapeHTML,
   getWeaponSVG,
 } from './ui-shell.js';
+import { initLusionFX } from './lusion-fx.js';
 
 async function bootstrap() {
   const page = document.body.dataset.page || 'home';
@@ -35,6 +36,9 @@ async function bootstrap() {
 
     // Home also embeds the subscribe form
     if (page === 'home') wireSubscribeForm(data);
+
+    // Activate Lusion-style WebGL fluid, reticle cursor, 3D tilt & kinetic reveals
+    initLusionFX();
   } catch (err) {
     console.error('Site initialization error:', err);
   }
