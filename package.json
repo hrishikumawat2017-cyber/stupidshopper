@@ -1,14 +1,9 @@
 {
-  "name": "veshaa",
+  "name": "kambakht1-zero-kills",
   "version": "1.0.0",
-  "description": "Veshaa – Indian ethnic fashion showcase. Premium frontend + MongoDB data layer.",
+  "description": "@kambakht1 (Zero kills) – Counter-Strike 2 Gaming Channel, Skins Marketplace, Achievements, Gear Setup & Gaming Store.",
   "private": true,
   "scripts": {
-    "seed": "node scripts/seed.js",
     "start": "npx serve . -p 5500"
-  },
-  "dependencies": {
-    "dotenv": "^16.4.5",
-    "mongodb": "^6.8.0"
   }
 }

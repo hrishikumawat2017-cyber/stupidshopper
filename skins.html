@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS2 Skins Marketplace — Zero kills (@kambakht1)</title>
+  <meta name="description" content="Browse Counter-Strike 2 skins for sale by Zero kills (@kambakht1). Knives, gloves, rifles, AWP, pistols with float values and trade links." />
+  <link rel="icon" type="image/jpeg" href="Images/zk-logo.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="skins">
+  <header id="site-nav"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Verified Steam Inventory • Zero kills</p>
+        <h1 class="page-title">Counter-Strike 2 <span class="text-amber">Skins Market</span></h1>
+        <p class="page-desc">
+          Browse skins listed directly by <strong>Zero kills (@kambakht1)</strong>. Inspect float values, pattern seeds, and send a trade or purchase inquiry straight to my Steam Trade URL.
+          <span class="placeholder-pill" style="margin-left:0.4rem;">Placeholder Inventory</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-pills" id="skins-category-pills">
+            <button class="pill-btn active" data-cat="All">All Skins</button>
+            <button class="pill-btn" data-cat="Knives & Gloves">Knives &amp; Gloves</button>
+            <button class="pill-btn" data-cat="Rifles">Rifles</button>
+            <button class="pill-btn" data-cat="Snipers">Snipers</button>
+            <button class="pill-btn" data-cat="Pistols">Pistols</button>
+          </div>
+
+          <div class="toolbar-inputs">
+            <select id="skins-wear-filter" class="input-control" aria-label="Filter by wear">
+              <option value="All">All Wear Conditions</option>
+              <option value="Factory New">Factory New</option>
+              <option value="Minimal Wear">Minimal Wear</option>
+              <option value="Field-Tested">Field-Tested</option>
+            </select>
+            <select id="skins-currency" class="input-control" aria-label="Currency">
+              <option value="INR">₹ INR</option>
+              <option value="USD">$ USD</option>
+            </select>
+            <input id="skins-search" type="search" class="input-control" placeholder="Search weapon or skin..." aria-label="Search skins" />
+          </div>
+        </div>
+
+        <div class="grid-4" id="skins-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SKIN OFFER MODAL -->
+  <div id="skin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="skin-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <p class="page-eyebrow" id="skin-modal-weapon">WEAPON</p>
+          <h2 id="skin-modal-title" style="font-family:var(--font-display); font-size:1.8rem;">Skin Name</h2>
+        </div>
+        <button type="button" class="icon-close" id="skin-modal-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div id="skin-modal-details" style="margin-bottom:1.25rem;"></div>
+
+      <form id="skin-offer-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="offer-buyer">Your Name / IGN *</label>
+            <input id="offer-buyer" type="text" required placeholder="Your Steam Name" />
+          </div>
+          <div class="form-group">
+            <label for="offer-contact">Phone / Discord ID *</label>
+            <input id="offer-contact" type="text" required placeholder="+91... or Discord tag" />
+          </div>
+          <div class="form-group full">
+            <label for="offer-trade-url">Your Steam Trade URL *</label>
+            <input id="offer-trade-url" type="url" required placeholder="https://steamcommunity.com/tradeoffer/new/?partner=..." />
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn btn-amber" style="width:100%;">Submit Buy / Trade Request</button>
+          </div>
+        </div>
+        <div id="skin-offer-status" class="form-status"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

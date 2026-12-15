@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscribe &amp; Join Squad — Zero kills (@kambakht1)</title>
+  <meta name="description" content="Subscribe to Zero kills (@kambakht1) and submit your Gaming ID & Phone Number for CS2 lobbies, skin drops, and giveaways." />
+  <link rel="icon" type="image/jpeg" href="Images/zk-logo.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="subscribe">
+  <header id="site-nav"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Community Roster &amp; Alerts</p>
+        <h1 class="page-title">Subscribe to <span class="text-amber">@kambakht1</span></h1>
+        <p class="page-desc">
+          Register your Gaming ID and Phone Number to join custom CS2 lobbies with <strong>Zero kills</strong>, get instant skin drop alerts, and enter giveaways.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="subscribe-box">
+          <div>
+            <h2 class="section-title" style="font-size:1.8rem;">Why Register Here?</h2>
+            <p class="section-sub" style="margin:0.65rem 0 1.25rem;">
+              YouTube subscriptions are great, but registering your Steam/Discord ID and phone number lets me invite you straight into CS2 lobbies and ping you first for skin sales &amp; giveaways.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:0.85rem;">
+              <div class="panel" style="padding:1rem;">
+                <strong class="text-amber">1. Play Live With Zero kills</strong>
+                <p style="font-size:0.88rem; color:var(--text-secondary);">Priority invites using your Steam ID / Discord tag during @kambakht1 streams.</p>
+              </div>
+              <div class="panel" style="padding:1rem;">
+                <strong class="text-cyan">2. Early Skin &amp; Gear Drops</strong>
+                <p style="font-size:0.88rem; color:var(--text-secondary);">Get WhatsApp / SMS pings before new skins hit public listings.</p>
+              </div>
+            </div>
+          </div>
+
+          <form id="subscribe-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sub-name">Your Name / Gamertag *</label>
+                <input id="sub-name" name="name" type="text" placeholder="e.g. AceHunter" required />
+              </div>
+
+              <div class="form-group">
+                <label for="sub-phone">Phone / WhatsApp Number *</label>
+                <input id="sub-phone" name="phone" type="tel" placeholder="e.g. +91 98765 43210" required />
+              </div>
+
+              <div class="form-group">
+                <label for="sub-gaming-id">Steam ID / Discord ID *</label>
+                <input id="sub-gaming-id" name="gamingId" type="text" placeholder="e.g. steam_id or user#0000" required />
+              </div>
+
+              <div class="form-group">
+                <label for="sub-platform">Primary ID Platform</label>
+                <select id="sub-platform" name="platform">
+                  <option value="Steam ID">Steam ID / Friend Code</option>
+                  <option value="Discord ID">Discord Username</option>
+                  <option value="FACEIT">FACEIT Handle</option>
+                  <option value="YouTube">YouTube Handle</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="sub-email">Email (Optional)</label>
+                <input id="sub-email" name="email" type="email" placeholder="you@example.com" />
+              </div>
+
+              <div class="form-group full">
+                <label>Notify Me About</label>
+                <div class="checkbox-row">
+                  <label class="check-chip"><input type="checkbox" name="interests" value="CS2 Lobbies" checked /> CS2 Lobbies</label>
+                  <label class="check-chip"><input type="checkbox" name="interests" value="Skin Drops" checked /> Skin Drops</label>
+                  <label class="check-chip"><input type="checkbox" name="interests" value="Giveaways" /> Giveaways</label>
+                  <label class="check-chip"><input type="checkbox" name="interests" value="Stream Alerts" /> Stream Alerts</label>
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-amber" style="width:100%;">Subscribe &amp; Save My Details</button>
+              </div>
+            </div>
+            <div id="subscribe-status" class="form-status" role="status"></div>
+          </form>
+        </div>
+
+        <!-- CREATOR SUBSCRIBER INBOX & EXPORT -->
+        <div class="panel" style="margin-top:2.25rem;">
+          <div class="section-header" style="margin-bottom:1rem;">
+            <div>
+              <h3 class="section-title" style="font-size:1.45rem;">Creator Subscriber Inbox (Local Preview + CSV Export)</h3>
+              <p class="section-sub">
+                Submissions save instantly in this browser for testing, and also POST to your configured Formspree/Web3Forms/Google Sheet webhook in <code>data/site-data.json</code> when live.
+              </p>
+            </div>
+            <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+              <button type="button" id="export-subs-csv" class="btn btn-cyan btn-sm">Export CSV</button>
+              <button type="button" id="clear-subs-btn" class="btn btn-ghost btn-sm">Clear Local List</button>
+            </div>
+          </div>
+          <div id="subscribers-table-wrap" style="overflow-x:auto;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

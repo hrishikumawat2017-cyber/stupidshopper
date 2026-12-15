@@ -1,0 +1,448 @@
+{
+  "channel": {
+    "youtubeHandle": "@kambakht1",
+    "youtubeUrl": "https://www.youtube.com/@kambakht1",
+    "gameName": "Zero kills",
+    "tagline": "Tactical CS2 Gameplay, High-Stakes Clutches & Verified Skins",
+    "primaryGame": "Counter-Strike 2 (CS2)",
+    "region": "India / SEA Servers",
+    "streamStatus": "LIVE SCHEDULE PLACEHOLDER • FRI–SUN 8:00 PM IST",
+    "bio": "Welcome to @kambakht1 — home of Zero kills. Streaming Counter-Strike 2 Premier grinds, FACEIT lobbies, clutch breakdowns, and curated CS2 skins & pro gaming gear.",
+    "discord": {
+      "label": "Discord Server [Placeholder]",
+      "inviteUrl": "https://discord.gg/YOUR-DISCORD-INVITE",
+      "handle": "discord.gg/YOUR-DISCORD-INVITE"
+    },
+    "steam": {
+      "steamId": "STEAM_0:1:00000000 [Placeholder]",
+      "steam64": "76561198000000000 [Placeholder]",
+      "profileUrl": "https://steamcommunity.com/id/YOUR-STEAM-ID",
+      "tradeUrl": "https://steamcommunity.com/tradeoffer/new/?partner=00000000&token=PLACEHOLDER"
+    },
+    "socials": {
+      "faceitUrl": "https://www.faceit.com/en/players/YOUR-FACEIT-ID",
+      "instagramUrl": "https://instagram.com/YOUR-INSTAGRAM",
+      "contactEmail": "your-email@example.com",
+      "whatsapp": "+91 00000 00000 [Placeholder]"
+    },
+    "subscriberConfig": {
+      "webhookUrl": "",
+      "webhookNote": "Paste a Formspree, Web3Forms, or Google Apps Script URL here to forward subscriber IDs and phone numbers directly to your inbox or Google Sheet."
+    },
+    "youtubeStats": {
+      "subscribers": "12.5K+ [Placeholder]",
+      "totalViews": "450K+ [Placeholder]",
+      "streamsCount": "180+ [Placeholder]"
+    },
+    "featuredVideos": [
+      {
+        "id": "vid-1",
+        "title": "1v5 Mirage Clutch in 22K Premier [Placeholder Clip]",
+        "category": "CS2 Highlights",
+        "duration": "12:40",
+        "views": "18.4K views",
+        "youtubeUrl": "https://www.youtube.com/@kambakht1",
+        "map": "Mirage"
+      },
+      {
+        "id": "vid-2",
+        "title": "Zero kills Road to Global / FACEIT Lvl 10 [Placeholder]",
+        "category": "Livestream VOD",
+        "duration": "2:14:05",
+        "views": "9.2K views",
+        "youtubeUrl": "https://www.youtube.com/@kambakht1",
+        "map": "Inferno"
+      },
+      {
+        "id": "vid-3",
+        "title": "My Full CS2 Inventory & Pro Peripherals Tour [Placeholder]",
+        "category": "Gear & Skins",
+        "duration": "15:18",
+        "views": "24.1K views",
+        "youtubeUrl": "https://www.youtube.com/@kambakht1",
+        "map": "Dust 2"
+      }
+    ]
+  },
+  "skins": [
+    {
+      "id": "skin-01",
+      "weapon": "Karambit",
+      "skinName": "Doppler (Phase 2)",
+      "category": "Knives & Gloves",
+      "rarity": "Covert",
+      "rarityColor": "#eb4b4b",
+      "wear": "Factory New",
+      "float": "0.0148",
+      "pattern": "Seed #412",
+      "statTrak": false,
+      "stickers": ["Clean Corner [Placeholder]"],
+      "priceINR": 148000,
+      "priceUSD": 1750,
+      "status": "Available",
+      "svgType": "karambit",
+      "accent": "#d946ef",
+      "notes": "Placeholder listing — replace with your actual knife skin, float, and price."
+    },
+    {
+      "id": "skin-02",
+      "weapon": "AK-47",
+      "skinName": "Fire Serpent",
+      "category": "Rifles",
+      "rarity": "Covert",
+      "rarityColor": "#eb4b4b",
+      "wear": "Field-Tested",
+      "float": "0.1824",
+      "pattern": "Seed #209",
+      "statTrak": false,
+      "stickers": ["Crown (Foil) [Placeholder]", "NaVi Holo"],
+      "priceINR": 78500,
+      "priceUSD": 930,
+      "status": "Available",
+      "svgType": "ak47",
+      "accent": "#22c55e",
+      "notes": "Low-float FT AK-47 placeholder. Add your exact sticker craft and trade hold date."
+    },
+    {
+      "id": "skin-03",
+      "weapon": "AWP",
+      "skinName": "Asiimov",
+      "category": "Snipers",
+      "rarity": "Covert",
+      "rarityColor": "#eb4b4b",
+      "wear": "Field-Tested",
+      "float": "0.2190",
+      "pattern": "Seed #881",
+      "statTrak": true,
+      "stickers": ["Zero kills Nametag [Placeholder]"],
+      "priceINR": 24500,
+      "priceUSD": 290,
+      "status": "Available",
+      "svgType": "awp",
+      "accent": "#f97316",
+      "notes": "StatTrak™ AWP placeholder listing."
+    },
+    {
+      "id": "skin-04",
+      "weapon": "M4A1-S",
+      "skinName": "Printstream",
+      "category": "Rifles",
+      "rarity": "Covert",
+      "rarityColor": "#eb4b4b",
+      "wear": "Minimal Wear",
+      "float": "0.0891",
+      "pattern": "Seed #514",
+      "statTrak": false,
+      "stickers": ["4x White Holo Craft [Placeholder]"],
+      "priceINR": 31000,
+      "priceUSD": 365,
+      "status": "Available",
+      "svgType": "m4a1s",
+      "accent": "#e2e8f0",
+      "notes": "Pearlescent finish placeholder. Update with your real M4A1-S skin."
+    },
+    {
+      "id": "skin-05",
+      "weapon": "Desert Eagle",
+      "skinName": "Blaze",
+      "category": "Pistols",
+      "rarity": "Restricted",
+      "rarityColor": "#8847ff",
+      "wear": "Factory New",
+      "float": "0.0094",
+      "pattern": "Seed #104",
+      "statTrak": false,
+      "stickers": ["Flammable (Foil) [Placeholder]"],
+      "priceINR": 62000,
+      "priceUSD": 735,
+      "status": "Trade Hold (3d)",
+      "svgType": "deagle",
+      "accent": "#f59e0b",
+      "notes": "0.00x float placeholder listing."
+    },
+    {
+      "id": "skin-06",
+      "weapon": "Sport Gloves",
+      "skinName": "Vice",
+      "category": "Knives & Gloves",
+      "rarity": "Extraordinary",
+      "rarityColor": "#e4ae39",
+      "wear": "Field-Tested",
+      "float": "0.2650",
+      "pattern": "Seed #633",
+      "statTrak": false,
+      "stickers": ["Clean Knuckles [Placeholder]"],
+      "priceINR": 112000,
+      "priceUSD": 1320,
+      "status": "Available",
+      "svgType": "gloves",
+      "accent": "#ec4899",
+      "notes": "Glove slot placeholder — update with your glove pair or replace with another skin."
+    },
+    {
+      "id": "skin-07",
+      "weapon": "USP-S",
+      "skinName": "Kill Confirmed",
+      "category": "Pistols",
+      "rarity": "Covert",
+      "rarityColor": "#eb4b4b",
+      "wear": "Minimal Wear",
+      "float": "0.1055",
+      "pattern": "Seed #77",
+      "statTrak": true,
+      "stickers": ["Headshot Guarantee [Placeholder]"],
+      "priceINR": 16800,
+      "priceUSD": 199,
+      "status": "Available",
+      "svgType": "usps",
+      "accent": "#ef4444",
+      "notes": "StatTrak™ CT pistol placeholder."
+    },
+    {
+      "id": "skin-08",
+      "weapon": "Glock-18",
+      "skinName": "Fade",
+      "category": "Pistols",
+      "rarity": "Restricted",
+      "rarityColor": "#8847ff",
+      "wear": "Factory New",
+      "float": "0.0112",
+      "pattern": "96% Fade [Placeholder]",
+      "statTrak": false,
+      "stickers": ["Faze Holo [Placeholder]"],
+      "priceINR": 124000,
+      "priceUSD": 1470,
+      "status": "Available",
+      "svgType": "glock",
+      "accent": "#a855f7",
+      "notes": "T-side pistol placeholder listing."
+    }
+  ],
+  "achievements": {
+    "careerStats": [
+      { "label": "CS2 Premier Rating", "value": "21,450 ELO", "sub": "Peak Season Rating [Placeholder]", "accent": "gold" },
+      { "label": "FACEIT Rank", "value": "Level 9", "sub": "2,040 ELO [Placeholder]", "accent": "cyan" },
+      { "label": "Hours in CS:GO / CS2", "value": "4,200+ hrs", "sub": "Verified Steam Hours [Placeholder]", "accent": "gold" },
+      { "label": "Headshot %", "value": "58.4%", "sub": "Career Rifle Avg [Placeholder]", "accent": "red" },
+      { "label": "K/D Ratio", "value": "1.34", "sub": "Competitive & Premier [Placeholder]", "accent": "cyan" },
+      { "label": "Clutch Win Rate", "value": "39%", "sub": "1vX Situations [Placeholder]", "accent": "gold" }
+    ],
+    "trophies": [
+      {
+        "id": "ach-1",
+        "title": "Global Elite (CS:GO Legacy)",
+        "year": "2023 [Placeholder]",
+        "tier": "Legend",
+        "description": "Reached the highest competitive rank in CS:GO matchmaking before the transition to Counter-Strike 2.",
+        "metric": "Top 0.7% Players"
+      },
+      {
+        "id": "ach-2",
+        "title": "Community Cup Champion",
+        "year": "2025 [Placeholder]",
+        "tier": "Gold",
+        "description": "1st Place with squad in a 32-team Indian CS2 community bracket with a 1.41 tournament rating.",
+        "metric": "1st / 32 Teams"
+      },
+      {
+        "id": "ach-3",
+        "title": "1v5 Mirage A-Site Ninja & Retake",
+        "year": "2026 [Placeholder]",
+        "tier": "Highlight",
+        "description": "Streamed live on @kambakht1 — defused with 0.4s left after wiping the full execute.",
+        "metric": "Live on Stream"
+      },
+      {
+        "id": "ach-4",
+        "title": "5-Year & 10-Year Veteran Coins",
+        "year": "2024 [Placeholder]",
+        "tier": "Medal",
+        "description": "Long-time Counter-Strike veteran with multiple Operation Coins & Service Medals.",
+        "metric": "6x Service Medals"
+      },
+      {
+        "id": "ach-5",
+        "title": "100+ Premier Aces Recorded",
+        "year": "2025 [Placeholder]",
+        "tier": "Combat",
+        "description": "Over 100 full 5-kill ace rounds archived across Mirage, Inferno, and Dust 2.",
+        "metric": "100+ Aces"
+      },
+      {
+        "id": "ach-6",
+        "title": "20K+ Premier Season Badge",
+        "year": "2026 [Placeholder]",
+        "tier": "Legend",
+        "description": "Broke into the top 2% CS2 Premier rating bracket solo & duo queueing on stream.",
+        "metric": "21,450 Peak"
+      }
+    ],
+    "mapPool": [
+      { "map": "Mirage", "winRate": 64, "matches": "420 Matches [Placeholder]", "role": "AWP / Mid Rifler" },
+      { "map": "Inferno", "winRate": 61, "matches": "315 Matches [Placeholder]", "role": "B Anchor / Lurker" },
+      { "map": "Dust 2", "winRate": 68, "matches": "390 Matches [Placeholder]", "role": "Entry / AWP" },
+      { "map": "Ancient", "winRate": 55, "matches": "140 Matches [Placeholder]", "role": "Mid Control" },
+      { "map": "Nuke", "winRate": 52, "matches": "110 Matches [Placeholder]", "role": "Outside Rifler" },
+      { "map": "Anubis", "winRate": 57, "matches": "125 Matches [Placeholder]", "role": "A Main Anchor" }
+    ]
+  },
+  "gear": {
+    "accessories": [
+      {
+        "slot": "Gaming Mouse",
+        "model": "Logitech G Pro X Superlight 2 [Placeholder]",
+        "spec": "60g Wireless • 800 DPI • 2000Hz Polling",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Keyboard",
+        "model": "Wooting 60HE+ [Placeholder]",
+        "spec": "Rapid Trigger 0.1mm • Lekker Linear60 Switches",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Mousepad",
+        "model": "Artisan Ninja FX Zero Soft XL [Placeholder]",
+        "spec": "Control/Balanced Weave • Black XL",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Headset / IEMs",
+        "model": "HyperX Cloud II / Moondrop IEM [Placeholder]",
+        "spec": "Directional Footstep Tuning • 3.5mm + DAC",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Monitor",
+        "model": "BenQ ZOWIE XL2566K 360Hz [Placeholder]",
+        "spec": "24.5\" TN • DyAc+ • 1280x960 Stretched",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Microphone",
+        "model": "Shure MV7 / HyperX QuadCast [Placeholder]",
+        "spec": "Cardioid Dynamic • Pop Filter & Boom Arm",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Gaming Chair",
+        "model": "Secretlab TITAN Evo [Placeholder]",
+        "spec": "4D Armrests • Lumbar Support",
+        "buyUrl": "#"
+      },
+      {
+        "slot": "Webcam / Cam",
+        "model": "Logitech StreamCam / Sony ZV-E10 [Placeholder]",
+        "spec": "1080p 60fps Facecam for @kambakht1 Live",
+        "buyUrl": "#"
+      }
+    ],
+    "pcSpecs": [
+      { "part": "Processor (CPU)", "value": "AMD Ryzen 7 7800X3D [Placeholder]" },
+      { "part": "Graphics Card (GPU)", "value": "NVIDIA GeForce RTX 4070 Ti Super 16GB [Placeholder]" },
+      { "part": "Memory (RAM)", "value": "32GB DDR5 6000MHz CL30 [Placeholder]" },
+      { "part": "Storage", "value": "2TB NVMe Gen4 SSD [Placeholder]" },
+      { "part": "Motherboard", "value": "B650 Gaming WiFi [Placeholder]" },
+      { "part": "Internet / Ping", "value": "300 Mbps Fiber • 18–35ms India Servers [Placeholder]" }
+    ],
+    "cs2Settings": {
+      "dpi": "800",
+      "sensitivity": "1.05 [Placeholder]",
+      "edpi": "840",
+      "resolution": "1280×960 (4:3 Stretched)",
+      "refreshRate": "360Hz",
+      "crosshairCode": "CSGO-XXXX-XXXX-XXXX-XXXX-XXXX [Placeholder]",
+      "launchOptions": "-novid -tickrate 128 -high +fps_max 400 [Placeholder]"
+    }
+  },
+  "storeItems": [
+    {
+      "id": "item-01",
+      "name": "Zero kills Pro Control XL Mousepad",
+      "category": "Mousepads",
+      "priceINR": 1899,
+      "badge": "Best Seller",
+      "stock": "In Stock [Placeholder]",
+      "specs": "900×400×4mm • Stitched Edges • Low-Friction Tactical Weave",
+      "description": "Custom CS2-inspired desk mat built for low-sens flicks and micro-adjustments.",
+      "accent": "#f5a623"
+    },
+    {
+      "id": "item-02",
+      "name": "@kambakht1 Esports Team Jersey",
+      "category": "Merch",
+      "priceINR": 1499,
+      "badge": "Limited Drop",
+      "stock": "Pre-Order [Placeholder]",
+      "specs": "Breathable Dry-Fit • Custom IGN Back Print Available",
+      "description": "Official @kambakht1 & Zero kills supporter jersey in obsidian gold & cyan.",
+      "accent": "#38bdf8"
+    },
+    {
+      "id": "item-03",
+      "name": "PTFE Pro Mouse Skates (Universal Dots)",
+      "category": "Peripherals",
+      "priceINR": 499,
+      "badge": "Pro Essential",
+      "stock": "In Stock [Placeholder]",
+      "specs": "40x Virgin PTFE Rounded Dots • Ultra-Low Static Friction",
+      "description": "Upgrade any wireless mouse glide for smoother tracking in CS2.",
+      "accent": "#22c55e"
+    },
+    {
+      "id": "item-04",
+      "name": "CS2 Tactical PBT Keycap Accent Set",
+      "category": "Keycaps",
+      "priceINR": 1299,
+      "badge": "New",
+      "stock": "In Stock [Placeholder]",
+      "specs": "WASD + ESC + Spacebar • Double-Shot PBT • Cherry Profile",
+      "description": "Textured amber & crimson WASD + bombsite icon keycaps for FPS players.",
+      "accent": "#ef4444"
+    },
+    {
+      "id": "item-05",
+      "name": "Arm Compression Gaming Sleeve",
+      "category": "Accessories",
+      "priceINR": 699,
+      "badge": "Popular",
+      "stock": "In Stock [Placeholder]",
+      "specs": "Lycra Ice-Silk • Zero Desk Drag • Thumbhole Fit",
+      "description": "Eliminates forearm friction during long Premier & FACEIT sessions.",
+      "accent": "#a855f7"
+    },
+    {
+      "id": "item-06",
+      "name": "RGB Aluminum Headset & Controller Stand",
+      "category": "Desk Gear",
+      "priceINR": 1699,
+      "badge": "Setup Upgrade",
+      "stock": "In Stock [Placeholder]",
+      "specs": "2x USB-A Passthrough • Weighted Anti-Slip Base",
+      "description": "Keep your headset and stream desk clean with subtle amber/cyan underglow.",
+      "accent": "#f5a623"
+    },
+    {
+      "id": "item-07",
+      "name": "Anti-Slip Mouse Grip Tape Kit",
+      "category": "Peripherals",
+      "priceINR": 399,
+      "badge": "Grip+",
+      "stock": "In Stock [Placeholder]",
+      "specs": "0.5mm Sweat-Absorbing Polymer • Pre-Cut & DIY Sheets",
+      "description": "Lock in your claw or palm grip during intense 1v3 clutch rounds.",
+      "accent": "#38bdf8"
+    },
+    {
+      "id": "item-08",
+      "name": "Zero kills Heavyweight Stream Hoodie",
+      "category": "Merch",
+      "priceINR": 2299,
+      "badge": "Creator Merch",
+      "stock": "Pre-Order [Placeholder]",
+      "specs": "420 GSM Cotton Fleece • Embroidered Crosshair Crest",
+      "description": "Heavyweight dark-mode gaming hoodie for late-night streams.",
+      "accent": "#f5a623"
+    }
+  ]
+}

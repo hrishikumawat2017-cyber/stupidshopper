@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaming Items Store — Zero kills (@kambakht1)</title>
+  <meta name="description" content="Shop gaming items, mousepads, PTFE skates, PBT keycaps, gaming sleeves, and @kambakht1 merch." />
+  <link rel="icon" type="image/jpeg" href="Images/zk-logo.jpg" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="store">
+  <header id="site-nav"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-eyebrow">Hardware, Merch &amp; Desk Upgrades</p>
+        <h1 class="page-title">Gaming <span class="text-cyan">Items Store</span></h1>
+        <p class="page-desc">
+          Physical gaming gear, pro FPS accessories, and official <strong>@kambakht1 / Zero kills</strong> drops. Add items to your loadout cart and submit an order request.
+          <span class="placeholder-pill" style="margin-left:0.4rem;">Placeholder Catalog</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="toolbar">
+          <div class="filter-pills" id="store-category-pills">
+            <button class="pill-btn active" data-cat="All">All Items</button>
+            <button class="pill-btn" data-cat="Mousepads">Mousepads</button>
+            <button class="pill-btn" data-cat="Peripherals">Peripherals</button>
+            <button class="pill-btn" data-cat="Keycaps">Keycaps</button>
+            <button class="pill-btn" data-cat="Merch">Merch</button>
+            <button class="pill-btn" data-cat="Accessories">Accessories</button>
+            <button class="pill-btn" data-cat="Desk Gear">Desk Gear</button>
+          </div>
+          <div class="toolbar-inputs">
+            <input id="store-search" type="search" class="input-control" placeholder="Search gaming items..." aria-label="Search gaming items" />
+            <button type="button" id="open-cart-btn" class="btn btn-amber btn-sm">Open Cart</button>
+          </div>
+        </div>
+
+        <div class="grid-4" id="store-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>
