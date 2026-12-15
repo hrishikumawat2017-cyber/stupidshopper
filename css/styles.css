@@ -144,10 +144,10 @@ button, input, select, textarea {
 .nav-brand img {
   width: 44px;
   height: 44px;
-  border-radius: 10px;
+  border-radius: 50%;
   object-fit: cover;
-  border: 1px solid var(--border-amber);
-  box-shadow: 0 0 18px rgba(245, 166, 35, 0.25);
+  border: 2px solid var(--cs-amber);
+  box-shadow: 0 0 18px rgba(245, 166, 35, 0.38);
 }
 
 .nav-brand-text {
@@ -506,13 +506,42 @@ button, input, select, textarea {
   box-shadow: var(--shadow-glow-amber);
 }
 
+.hud-portrait-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.hud-portrait {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--cs-amber-bright);
+  box-shadow: 0 0 36px rgba(245, 166, 35, 0.42), 0 0 18px rgba(239, 68, 68, 0.25);
+}
+
+.hud-portrait-tag {
+  margin-top: -14px;
+  padding: 0.22rem 0.75rem;
+  border-radius: 999px;
+  background: #090b10;
+  border: 1px solid var(--cs-amber);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--cs-amber-bright);
+}
+
 .hud-header {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding-bottom: 1.15rem;
+  padding-bottom: 1rem;
   border-bottom: 1px solid var(--border-subtle);
-  margin-bottom: 1.15rem;
+  margin-bottom: 1rem;
 }
 
 .hud-avatar {
@@ -1442,6 +1471,16 @@ header, main, footer {
 .lusion-curtain-inner {
   text-align: center;
   width: min(320px, 85vw);
+}
+
+.lusion-curtain-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 0.9rem;
+  border: 2px solid var(--cs-amber-bright);
+  box-shadow: 0 0 28px rgba(245, 166, 35, 0.45);
 }
 
 .lusion-curtain-tag {

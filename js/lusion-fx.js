@@ -56,6 +56,7 @@ function initPreloaderAndTransitions() {
   curtain.className = 'lusion-curtain';
   curtain.innerHTML = `
     <div class="lusion-curtain-inner">
+      <img src="Images/zero-kills-avatar.jpg" alt="Zero kills" class="lusion-curtain-avatar" />
       <div class="lusion-curtain-tag">ZERO KILLS // @KAMBAKHT1</div>
       <div class="lusion-curtain-num" id="lusion-loader-num">00%</div>
       <div class="lusion-curtain-line"><span id="lusion-loader-fill"></span></div>

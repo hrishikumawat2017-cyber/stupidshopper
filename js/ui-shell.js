@@ -55,7 +55,7 @@ export function renderShell(data, activePage) {
     navEl.innerHTML = `
       <div class="navbar-inner">
         <a href="index.html" class="nav-brand">
-          <img src="Images/zk-logo.jpg" alt="Zero kills logo" />
+          <img src="Images/zero-kills-avatar.jpg" alt="Zero kills logo" />
           <div class="nav-brand-text">
             <span class="nav-brand-ign">${escapeHTML(ch.gameName)}</span>
             <span class="nav-brand-handle">${escapeHTML(ch.youtubeHandle)} • CS2</span>
@@ -101,7 +101,7 @@ export function renderShell(data, activePage) {
         <div class="footer-grid">
           <div>
             <div class="nav-brand" style="margin-bottom:0.85rem;">
-              <img src="Images/zk-logo.jpg" alt="Zero kills emblem" />
+              <img src="Images/zero-kills-avatar.jpg" alt="Zero kills emblem" />
               <div class="nav-brand-text">
                 <span class="nav-brand-ign">${escapeHTML(ch.gameName)}</span>
                 <span class="nav-brand-handle">${escapeHTML(ch.youtubeHandle)}</span>
