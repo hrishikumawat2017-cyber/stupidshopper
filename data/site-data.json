@@ -81,6 +81,7 @@
       "priceUSD": 1750,
       "status": "Available",
       "svgType": "karambit",
+      "image": "Images/skin-karambit.jpg",
       "accent": "#d946ef",
       "notes": "Placeholder listing — replace with your actual knife skin, float, and price."
     },
@@ -100,6 +101,7 @@
       "priceUSD": 930,
       "status": "Available",
       "svgType": "ak47",
+      "image": "Images/skin-ak47.jpg",
       "accent": "#22c55e",
       "notes": "Low-float FT AK-47 placeholder. Add your exact sticker craft and trade hold date."
     },
@@ -119,6 +121,7 @@
       "priceUSD": 290,
       "status": "Available",
       "svgType": "awp",
+      "image": "Images/skin-awp.jpg",
       "accent": "#f97316",
       "notes": "StatTrak™ AWP placeholder listing."
     },
@@ -138,6 +141,7 @@
       "priceUSD": 365,
       "status": "Available",
       "svgType": "m4a1s",
+      "image": "Images/skin-m4a1s.jpg",
       "accent": "#e2e8f0",
       "notes": "Pearlescent finish placeholder. Update with your real M4A1-S skin."
     },
@@ -157,6 +161,7 @@
       "priceUSD": 735,
       "status": "Trade Hold (3d)",
       "svgType": "deagle",
+      "image": "Images/skin-deagle.jpg",
       "accent": "#f59e0b",
       "notes": "0.00x float placeholder listing."
     },
@@ -176,6 +181,7 @@
       "priceUSD": 1320,
       "status": "Available",
       "svgType": "gloves",
+      "image": "Images/skin-gloves.jpg",
       "accent": "#ec4899",
       "notes": "Glove slot placeholder — update with your glove pair or replace with another skin."
     },
@@ -195,6 +201,7 @@
       "priceUSD": 199,
       "status": "Available",
       "svgType": "usps",
+      "image": "Images/skin-usps.jpg",
       "accent": "#ef4444",
       "notes": "StatTrak™ CT pistol placeholder."
     },
@@ -214,6 +221,7 @@
       "priceUSD": 1470,
       "status": "Available",
       "svgType": "glock",
+      "image": "Images/skin-glock.jpg",
       "accent": "#a855f7",
       "notes": "T-side pistol placeholder listing."
     }

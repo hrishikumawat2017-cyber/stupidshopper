@@ -669,6 +669,18 @@ function tryWebGLFluid(canvas) {
     { passive: true }
   );
 
+  // Bomb & faction shockwave bursts
+  window.addEventListener('zk-bomb-event', (e) => {
+    const kind = e.detail?.type;
+    const burstCol =
+      kind === 'defuse' ? [0.08, 0.85, 1.0] : kind === 'explode' ? [1.0, 0.2, 0.1] : [1.0, 0.65, 0.08];
+    const rays = kind === 'explode' ? 12 : 7;
+    for (let i = 0; i < rays; i++) {
+      const a = (i / rays) * Math.PI * 2;
+      splat(0.5, 0.5, Math.cos(a) * 340, Math.sin(a) * 340, burstCol);
+    }
+  });
+
   // Initial ambient swirl on load
   splat(0.25, 0.65, 110, -40, [0.85, 0.48, 0.08]);
   splat(0.75, 0.45, -110, 50, [0.16, 0.65, 0.9]);

@@ -20,6 +20,7 @@ import {
   getWeaponSVG,
 } from './ui-shell.js';
 import { initLusionFX } from './lusion-fx.js';
+import { initC4BombWidget } from './c4-bomb.js';
 
 async function bootstrap() {
   const page = document.body.dataset.page || 'home';
@@ -110,6 +111,84 @@ function initHome(data) {
       )
       .join('');
   }
+
+  // Interactive C4 Bomb Gesture Widget + CT/T Side Picker
+  initC4BombWidget('c4-bomb-host', showToast);
+
+  const ctCard = document.getElementById('card-faction-ct');
+  const tCard = document.getElementById('card-faction-t');
+  document.getElementById('pick-ct-btn')?.addEventListener('click', () => {
+    ctCard?.classList.add('selected');
+    tCard?.classList.remove('selected');
+    window.dispatchEvent(new CustomEvent('zk-bomb-event', { detail: { type: 'defuse' } }));
+    showToast('Joined TEAM CT! Hold site & defuse the C4!');
+  });
+  document.getElementById('pick-t-btn')?.addEventListener('click', () => {
+    tCard?.classList.add('selected');
+    ctCard?.classList.remove('selected');
+    window.dispatchEvent(new CustomEvent('zk-bomb-event', { detail: { type: 'plant' } }));
+    showToast('Joined TEAM T! Rush B & plant 7355608!');
+  });
+
+  // Featured Gun Skins Showcase on Home
+  const homeSkinsGrid = document.getElementById('home-skins-showcase');
+  if (homeSkinsGrid) {
+    homeSkinsGrid.innerHTML = data.skins
+      .slice(0, 4)
+      .map((s) => renderSkinCardHTML(s, 'INR', true))
+      .join('');
+  }
+}
+
+function renderSkinCardHTML(s, currency = 'INR', linkToSkins = false) {
+  const floatPct = Math.min(98, Math.max(2, parseFloat(s.float) * 100));
+  const price = currency === 'INR' ? formatINR(s.priceINR) : `$${s.priceUSD.toLocaleString('en-US')}`;
+  const altPrice = currency === 'INR' ? `~$${s.priceUSD} USD` : `~${formatINR(s.priceINR)}`;
+  const isAvail = s.status.toLowerCase().includes('available');
+  const visual = s.image
+    ? `<img src="${escapeHTML(s.image)}" alt="${escapeHTML(s.weapon)} ${escapeHTML(s.skinName)}" class="skin-art" loading="lazy" />`
+    : getWeaponSVG(s.svgType, s.accent);
+
+  const actionBtn = linkToSkins
+    ? `<a href="skins.html" class="btn btn-amber btn-sm">Inspect</a>`
+    : `<button type="button" class="btn btn-amber btn-sm" data-skin-id="${escapeHTML(s.id)}">Buy / Offer</button>`;
+
+  return `
+    <article class="skin-card">
+      <div class="skin-rarity-bar" style="background:${escapeHTML(s.rarityColor)};"></div>
+      <div class="skin-visual">
+        <div class="skin-badges">
+          <div>${s.statTrak ? '<span class="badge badge-stattrak">StatTrak&trade;</span>' : `<span class="badge" style="background:rgba(7,9,14,0.8); color:var(--text-primary);">${escapeHTML(s.rarity)}</span>`}</div>
+          <span class="badge ${isAvail ? 'badge-avail' : 'badge-hold'}">${escapeHTML(s.status)}</span>
+        </div>
+        ${visual}
+      </div>
+      <div class="skin-body">
+        <div>
+          <div class="skin-weapon">${escapeHTML(s.weapon)} • ${escapeHTML(s.pattern)}</div>
+          <h3 class="skin-name">${escapeHTML(s.skinName)}</h3>
+        </div>
+        <div class="float-meter">
+          <div class="float-meta">
+            <span>${escapeHTML(s.wear)}</span>
+            <span class="text-cyan">Float: ${escapeHTML(s.float)}</span>
+          </div>
+          <div class="float-bar">
+            <div class="float-marker" style="left:${floatPct}%;"></div>
+          </div>
+        </div>
+        <div class="skin-stickers">
+          ${s.stickers.map((st) => `<span class="sticker-tag">${escapeHTML(st)}</span>`).join('')}
+        </div>
+        <div class="skin-footer">
+          <div class="price-block">
+            <strong>${price}</strong>
+            <span>${altPrice}</span>
+          </div>
+          ${actionBtn}
+        </div>
+      </div>
+    </article>`;
 }
 
 /* ════════════════════════════════════════════════════════════════
@@ -145,55 +224,7 @@ function initSkins(data) {
       return;
     }
 
-    grid.innerHTML = filtered
-      .map((s) => {
-        const floatPct = Math.min(98, Math.max(2, parseFloat(s.float) * 100));
-        const price = currency === 'INR' ? formatINR(s.priceINR) : `$${s.priceUSD.toLocaleString('en-US')}`;
-        const altPrice = currency === 'INR' ? `~$${s.priceUSD} USD` : `~${formatINR(s.priceINR)}`;
-        const isAvail = s.status.toLowerCase().includes('available');
-
-        return `
-        <article class="skin-card">
-          <div class="skin-rarity-bar" style="background:${escapeHTML(s.rarityColor)};"></div>
-          <div class="skin-visual">
-            <div class="skin-badges">
-              <div>${s.statTrak ? '<span class="badge badge-stattrak">StatTrak&trade;</span>' : `<span class="badge" style="background:rgba(255,255,255,0.06); color:var(--text-secondary);">${escapeHTML(s.rarity)}</span>`}</div>
-              <span class="badge ${isAvail ? 'badge-avail' : 'badge-hold'}">${escapeHTML(s.status)}</span>
-            </div>
-            ${getWeaponSVG(s.svgType, s.accent)}
-          </div>
-
-          <div class="skin-body">
-            <div>
-              <div class="skin-weapon">${escapeHTML(s.weapon)} • ${escapeHTML(s.pattern)}</div>
-              <h3 class="skin-name">${escapeHTML(s.skinName)}</h3>
-            </div>
-
-            <div class="float-meter">
-              <div class="float-meta">
-                <span>${escapeHTML(s.wear)}</span>
-                <span class="text-cyan">Float: ${escapeHTML(s.float)}</span>
-              </div>
-              <div class="float-bar">
-                <div class="float-marker" style="left:${floatPct}%;"></div>
-              </div>
-            </div>
-
-            <div class="skin-stickers">
-              ${s.stickers.map((st) => `<span class="sticker-tag">${escapeHTML(st)}</span>`).join('')}
-            </div>
-
-            <div class="skin-footer">
-              <div class="price-block">
-                <strong>${price}</strong>
-                <span>${altPrice}</span>
-              </div>
-              <button type="button" class="btn btn-amber btn-sm" data-skin-id="${escapeHTML(s.id)}">Buy / Offer</button>
-            </div>
-          </div>
-        </article>`;
-      })
-      .join('');
+    grid.innerHTML = filtered.map((s) => renderSkinCardHTML(s, currency, false)).join('');
 
     grid.querySelectorAll('[data-skin-id]').forEach((btn) => {
       btn.addEventListener('click', () => openSkinModal(data, btn.dataset.skinId));
@@ -228,6 +259,7 @@ function openSkinModal(data, skinId) {
   document.getElementById('skin-modal-title').textContent = `${skin.statTrak ? 'StatTrak™ ' : ''}${skin.skinName}`;
   document.getElementById('skin-modal-details').innerHTML = `
     <div class="panel" style="background:var(--bg-void);">
+      ${skin.image ? `<img src="${escapeHTML(skin.image)}" alt="${escapeHTML(skin.skinName)}" style="width:100%; height:190px; object-fit:cover; border-radius:10px; border:2px solid #07090e; margin-bottom:0.85rem;" />` : ''}
       <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
         <strong class="text-amber" style="font-size:1.3rem;">${formatINR(skin.priceINR)} ($${skin.priceUSD})</strong>
         <span class="mono" style="font-size:0.8rem; color:var(--text-secondary);">${escapeHTML(skin.pattern)} • ${escapeHTML(skin.status)}</span>
